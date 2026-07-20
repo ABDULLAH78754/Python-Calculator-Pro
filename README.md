@@ -1,147 +1,203 @@
 # 🧮 Python Calculator Pro
 
-A modular command-line calculator built with Python. This project supports basic arithmetic operations, calculation history, undo functionality, and error handling using a clean, function-based architecture.
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python)
+![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+
+### 🚀 A Powerful Terminal-Based Calculator Built with Python
+
+Perform advanced mathematical calculations with a clean interface, history management, memory functions, and much more.
+
+</div>
 
 ---
 
-## ✨ Features
+# ✨ Features
 
-- ➕ Addition
-- ➖ Subtraction
-- ✖️ Multiplication
-- ➗ Division
-- 📊 Modulus
-- ↩️ Undo previous calculation
-- 📜 Calculation history
-- ⚠️ Division by zero protection
-- 🧩 Modular code structure
-- 💻 Easy-to-use command-line interface
+✅ Basic Arithmetic Operations
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- Modulus
+- Floor Division
+- Exponentiation
+
+✅ Scientific Calculations
+- Square Root
+- Power
+- Percentage
+- Absolute Value
+- Logarithm
+- Trigonometric Functions
+
+✅ Smart Calculator
+- Input Validation
+- Error Handling
+- Continuous Calculation Mode
+- User-Friendly Menu
+
+✅ Memory Functions
+- Store Results
+- Recall Memory
+- Clear Memory
+
+✅ History System
+- Save Calculation History
+- View Previous Calculations
+- Automatic History Management
+
+✅ Clean User Interface
+- Beautiful Console Layout
+- Easy Navigation
+- Beginner Friendly
 
 ---
 
-## 📁 Project Structure
+# 📸 Preview
+
+```text
+===============================
+      PYTHON CALCULATOR PRO
+===============================
+
+1. Addition
+2. Subtraction
+3. Multiplication
+4. Division
+5. Power
+6. Square Root
+7. History
+8. Memory
+9. Exit
+
+Choose an option:
+```
+
+---
+
+# 🛠️ Technologies Used
+
+- Python 3
+- Math Module
+- JSON
+- File Handling
+- Functions
+- Exception Handling
+- Loops
+- Modular Programming
+
+---
+
+# 📂 Project Structure
 
 ```
 Python-Calculator-Pro/
 │
-├── main.py
-├── calculation_function.py
+├── calculator.py
+├── history.json
 ├── README.md
-├── LICENSE
-└── .gitignore
+└── assets/
 ```
 
 ---
 
-## 🚀 Getting Started
+# 🚀 Getting Started
 
-### Clone the repository
+### Clone the Repository
 
 ```bash
 git clone https://github.com/ABDULLAH78754/Python-Calculator-Pro.git
 ```
 
-### Navigate to the project folder
+### Navigate to the Project
 
 ```bash
 cd Python-Calculator-Pro
 ```
 
-### Run the program
+### Run
 
 ```bash
-python main.py
+python calculator.py
 ```
 
 ---
 
-## 📖 Usage
+# 💡 Why This Project?
 
-```
-Enter your number: 10
+This project was developed to improve Python programming skills while building a practical application.
 
-Result = 10
+It demonstrates:
 
-Enter operation:
-+, -, *, /, %, undo, history, =
-
-Example:
-
-+ 5
-Result = 15
-
-* 2
-Result = 30
-
-history
-
-1. 10
-2. 15
-3. 30
-
-undo
-
-Result = 15
-```
+- Clean Code Structure
+- Problem Solving
+- File Handling
+- Exception Handling
+- Mathematical Logic
+- JSON Data Storage
+- User Interaction
 
 ---
 
-## 🛠 Technologies Used
+# 📈 Future Improvements
 
-- Python 3
-- Git
-- GitHub
-
----
-
-## 🎯 Learning Objectives
-
-This project helped me practice:
-
-- Python Functions
-- Modular Programming
-- Loops
-- Conditional Statements
-- Lists
-- User Input Handling
-- Error Handling
-- Basic Software Design
-- Git & GitHub
+- GUI Version (Tkinter / PyQt)
+- Dark Theme Interface
+- Voice Commands
+- Graph Plotting
+- Unit Converter
+- Currency Converter
+- Equation Solver
+- Matrix Calculator
+- AI Assistant Integration
 
 ---
 
-## 🚀 Future Improvements
+# 🤝 Contributing
 
-- Scientific Calculator
-- Square Root
-- Power & Exponent
-- Memory Functions (M+, M-, MR)
-- Save History to JSON
-- Load Previous History
-- Keyboard Shortcuts
-- Graphical User Interface (Tkinter)
-- Unit Testing
+Contributions are welcome!
 
----
-
-## 🤝 Contributing
-
-Contributions, suggestions, and improvements are welcome. Feel free to fork this repository and submit a pull request.
+1. Fork the repository
+2. Create a new branch
+3. Make your changes
+4. Commit
+5. Push
+6. Create a Pull Request
 
 ---
 
-## 📄 License
+# ⭐ Support
+
+If you like this project, don't forget to ⭐ Star the repository.
+
+It motivates me to build more useful open-source projects.
+
+---
+
+# 👨‍💻 Developer
+
+**Abdullah**
+
+🎓 B.Tech Artificial Intelligence & Machine Learning
+
+🌐 GitHub:
+https://github.com/ABDULLAH78754
+
+---
+
+## 📜 License
 
 This project is licensed under the MIT License.
 
 ---
 
-## 👨‍💻 Author
+<div align="center">
 
-**Abdullah**
+### ❤️ Made with Python by Abdullah
 
-GitHub: https://github.com/ABDULLAH78754
+**Happy Coding! 🚀**
 
----
-
-⭐ If you found this project helpful, consider giving it a star!
+</div>
