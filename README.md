@@ -1,158 +1,236 @@
-# 🧮 Python Calculator Pro
-
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python)
-![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+# 🧮 Python Calculator Pro
 
-### 🚀 A Powerful Terminal-Based Calculator Built with Python
+### A Fast, Lightweight & Interactive Command-Line Calculator Built with Python
 
-Perform advanced mathematical calculations with a clean interface, history management, memory functions, and much more.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.13-blue?style=for-the-badge&logo=python">
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Project-Beginner%20Friendly-orange?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Open%20Source-Yes-brightgreen?style=for-the-badge">
+</p>
+
+**Python Calculator Pro** is a clean, modular, and user-friendly command-line calculator developed using Python. It performs essential arithmetic operations while providing advanced features like **Undo**, **Calculation History**, and **Error Handling**, making it more powerful than a basic calculator.
+
+---
+
+### ⭐ If you find this project useful, don't forget to Star the repository!
 
 </div>
 
 ---
 
+# 📖 Overview
+
+This project was created to strengthen Python programming skills by applying concepts such as:
+
+- Functions
+- Modular Programming
+- Lists
+- Loops
+- Conditional Statements
+- Error Handling
+- Memory Management
+
+The calculator is designed with simplicity, performance, and clean code in mind.
+
+---
+
 # ✨ Features
 
-✅ Basic Arithmetic Operations
-- Addition
-- Subtraction
-- Multiplication
-- Division
-- Modulus
-- Floor Division
-- Exponentiation
+## 🧮 Arithmetic Operations
 
-✅ Scientific Calculations
-- Square Root
-- Power
-- Percentage
-- Absolute Value
-- Logarithm
-- Trigonometric Functions
-
-✅ Smart Calculator
-- Input Validation
-- Error Handling
-- Continuous Calculation Mode
-- User-Friendly Menu
-
-✅ Memory Functions
-- Store Results
-- Recall Memory
-- Clear Memory
-
-✅ History System
-- Save Calculation History
-- View Previous Calculations
-- Automatic History Management
-
-✅ Clean User Interface
-- Beautiful Console Layout
-- Easy Navigation
-- Beginner Friendly
+- ➕ Addition
+- ➖ Subtraction
+- ✖ Multiplication
+- ➗ Division
+- 🟢 Modulus
 
 ---
 
-# 📸 Preview
+## ⚡ Smart Functionalities
 
-```text
-===============================
-      PYTHON CALCULATOR PRO
-===============================
-
-1. Addition
-2. Subtraction
-3. Multiplication
-4. Division
-5. Power
-6. Square Root
-7. History
-8. Memory
-9. Exit
-
-Choose an option:
-```
+- ↩ Undo the last calculation
+- 📜 View complete calculation history
+- 🎯 Continuous calculations without restarting
+- 🔄 Interactive menu-driven interface
+- ⚡ Fast execution
+- 🧠 Constant memory usage
 
 ---
 
-# 🛠️ Technologies Used
+## 🛡 Error Handling
 
-- Python 3
-- Math Module
-- JSON
-- File Handling
-- Functions
-- Exception Handling
-- Loops
-- Modular Programming
+The calculator safely handles:
+
+- ❌ Division by zero
+- ❌ Modulus by zero
+- ❌ Invalid operators
+- ❌ Undo without previous calculations
+
+This ensures the program never crashes during normal usage.
 
 ---
 
-# 📂 Project Structure
+# 🏗 Project Structure
 
 ```
 Python-Calculator-Pro/
 │
-├── calculator.py
-├── history.json
-├── README.md
-└── assets/
+├── main.py
+│      ├── User Interface
+│      ├── Menu System
+│      ├── Calculator Loop
+│      └── User Input Handling
+│
+├── calculation_function.py
+│      ├── Addition
+│      ├── Subtraction
+│      ├── Multiplication
+│      ├── Division
+│      ├── Modulus
+│      ├── Undo
+│      ├── History
+│      └── History Management
+│
+└── README.md
 ```
 
 ---
 
 # 🚀 Getting Started
 
-### Clone the Repository
+## Clone Repository
 
 ```bash
 git clone https://github.com/ABDULLAH78754/Python-Calculator-Pro.git
 ```
 
-### Navigate to the Project
+## Navigate to Project
 
 ```bash
 cd Python-Calculator-Pro
 ```
 
-### Run
+## Run
 
 ```bash
-python calculator.py
+python main.py
 ```
 
 ---
 
-# 💡 Why This Project?
+# 💻 Example
 
-This project was developed to improve Python programming skills while building a practical application.
+```
+******************* Welcome in Python Calculator *******************
 
-It demonstrates:
+1. Continue Calculation
+2. Exit
 
-- Clean Code Structure
-- Problem Solving
-- File Handling
-- Exception Handling
-- Mathematical Logic
-- JSON Data Storage
-- User Interaction
+Choose option: 1
+
+Enter your number: 25
+
+Result = 25
+
+Enter operation (+, -, *, /, %, undo, history, =)
+
++
+
+Enter your number: 15
+
+Result = 40
+
+history
+
+History
+
+1. 25
+2. 40
+
+undo
+
+Result = 25
+
+=
+
+Final Result = 25
+```
 
 ---
 
-# 📈 Future Improvements
+# 📋 Supported Commands
 
-- GUI Version (Tkinter / PyQt)
-- Dark Theme Interface
-- Voice Commands
-- Graph Plotting
-- Unit Converter
-- Currency Converter
-- Equation Solver
-- Matrix Calculator
-- AI Assistant Integration
+| Command | Description |
+|----------|-------------|
+| `+` | Addition |
+| `-` | Subtraction |
+| `*` | Multiplication |
+| `/` | Division |
+| `%` | Modulus |
+| `undo` | Undo previous calculation |
+| `history` | Display calculation history |
+| `=` | Finish calculation |
+
+---
+
+# ⚙ Performance
+
+## Time Complexity
+
+| Operation | Complexity |
+|-----------|------------|
+| Addition | **O(1)** |
+| Subtraction | **O(1)** |
+| Multiplication | **O(1)** |
+| Division | **O(1)** |
+| Modulus | **O(1)** |
+| Undo | **O(1)** |
+| History Display | **O(n)** |
+
+---
+
+## Memory Optimization
+
+Instead of storing unlimited history, the calculator stores only the **latest 2000 calculations**.
+
+### Advantages
+
+- ✅ Constant Memory Usage
+- ✅ Faster Performance
+- ✅ No Memory Overflow
+- ✅ Suitable for Long-Term Usage
+
+---
+
+# 🧠 Programming Concepts Used
+
+- Python Functions
+- Modular Programming
+- Loops
+- Conditional Statements
+- Lists
+- User Input
+- Error Handling
+- Memory Management
+- Algorithm Design
+
+---
+
+# 🔮 Future Improvements
+
+- 🔢 Scientific Calculator
+- √ Square Root
+- x² Power Function
+- 📁 Save History to File
+- 📄 Export Calculation History
+- 🎨 GUI Version (Tkinter)
+- 🌙 Dark Theme
+- 🧪 Unit Testing
+- 📝 Expression Evaluation
+- 📊 Statistics of Calculations
 
 ---
 
@@ -160,44 +238,38 @@ It demonstrates:
 
 Contributions are welcome!
 
-1. Fork the repository
-2. Create a new branch
-3. Make your changes
-4. Commit
-5. Push
-6. Create a Pull Request
+If you'd like to improve this project:
+
+1. Fork this repository.
+2. Create a new branch.
+3. Commit your changes.
+4. Open a Pull Request.
 
 ---
 
-# ⭐ Support
+# 👨‍💻 Author
 
-If you like this project, don't forget to ⭐ Star the repository.
+## Abdullah
 
-It motivates me to build more useful open-source projects.
+🎓 B.Tech in Artificial Intelligence & Machine Learning
 
----
-
-# 👨‍💻 Developer
-
-**Abdullah**
-
-🎓 B.Tech Artificial Intelligence & Machine Learning
-
-🌐 GitHub:
-https://github.com/ABDULLAH78754
-
----
-
-## 📜 License
-
-This project is licensed under the MIT License.
+- **GitHub:** https://github.com/ABDULLAH78754
+- **LinkedIn:** *(Add your LinkedIn Profile)*
 
 ---
 
 <div align="center">
 
-### ❤️ Made with Python by Abdullah
+## ⭐ Show Your Support
 
-**Happy Coding! 🚀**
+If you found this project helpful,
+
+**Please consider giving it a ⭐ Star on GitHub!**
+
+It motivates me to build more high-quality open-source projects.
+
+---
+
+Made with ❤️ using Python
 
 </div>
