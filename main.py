@@ -16,33 +16,28 @@ def calculator():
         elif operator == "history":
             calculation_function.show_history(history)
             continue
+
+        elif operator == "=":
+            print(f"\nFinal Result = {result}")
+            break
+        
         else:
             num = float(input("Enter your number: "))
             if operator == "+":
                 result = calculation_function.add(result, num)
-                history.append(result)
+                calculation_function.history_l(history, result)
             elif operator == "-":
                 result = calculation_function.subtract(result, num)
-                history.append(result)
+                calculation_function.history_l(history, result)
             elif operator == "*":
                 result = calculation_function.multiply(result, num)
-                history.append(result)
+                calculation_function.history_l(history, result)
             elif operator == "/":
                 result = calculation_function.divide(result, num)
-                history.append(result)
+                calculation_function.history_l(history, result)
             elif operator == "%":
                 result = calculation_function.modules(result, num)
-                history.append(result)
-            elif operator == "=":
-                print(f"\nFinal Result = {result}")
-                break
-
-            else:
-                num = float(input("Enter your number: "))
-            
-                
-            
-        
+                calculation_function.history_l(history, result)    
 
 
 def main():

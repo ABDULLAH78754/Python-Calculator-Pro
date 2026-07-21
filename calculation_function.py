@@ -37,3 +37,10 @@ def show_history(history):
 
     for i, value in enumerate(history, start=1):
         print(f"{i}. {value}")
+
+def history_l(history ,result):
+    if len(history) < 2000:
+        history.append(result)
+    else:
+        history.pop(0)
+        history.append(result)
